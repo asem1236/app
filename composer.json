@@ -1,0 +1,12 @@
+{
+    "name": "comp-tech/app",
+    "description": "A PHP Application For trancking",
+    "type": "project",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "src/Framework",
+            "App\\": "src/App"
+        }
+    }
+}
